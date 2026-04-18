@@ -31,7 +31,7 @@ struct Splash {
       router.replaceUrl({
         url: 'pages/Index'
       }).catch((err: Error) => {
-        console.error('[PatentHub] 跳转主页失败:', err.message);
+        console.error('[InnoForge] 跳转主页失败:', err.message);
       });
     }, 2000);
   }
@@ -54,7 +54,7 @@ struct Splash {
           .fontSize(80)
           .opacity(this.logoOpacity)
 
-        Text('Patent Hub')
+        Text('InnoForge')
           .fontSize(36)
           .fontWeight(FontWeight.Bold)
           .fontColor('#58a6ff')
@@ -80,10 +80,10 @@ struct Splash {
 
       // 底部版本信息
       Column() {
-        Text('Powered by Patent Hub')
+        Text('Powered by InnoForge')
           .fontSize(12)
           .fontColor('#484f58')
-        Text('v0.3.5')
+        Text('v0.5.4')
           .fontSize(11)
           .fontColor('#30363d')
           .margin({ top: 4 })

@@ -55,7 +55,7 @@ struct Index {
         .width(48)
         .height(48)
         .color('#58a6ff')
-      Text('正在加载 Patent Hub...')
+      Text('正在加载 InnoForge...')
         .fontSize(14)
         .fontColor('#8b949e')
         .margin({ top: 12 })
@@ -98,7 +98,7 @@ struct Index {
           this.reload();
         })
 
-      Text('请确认 Patent Hub 服务运行在\nhttp://127.0.0.1:3000')
+      Text('请确认 InnoForge 服务运行在\nhttp://127.0.0.1:3000')
         .fontSize(12)
         .fontColor('#484f58')
         .textAlign(TextAlign.Center)

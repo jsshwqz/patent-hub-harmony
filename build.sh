@@ -1,7 +1,7 @@
 #!/bin/bash
 # =============================================================================
-# Patent Hub - HarmonyOS HAP 构建脚本
-# Patent Hub - HarmonyOS HAP Build Script
+# InnoForge - HarmonyOS HAP 构建脚本
+# InnoForge - HarmonyOS HAP Build Script
 #
 # 前置条件 / Prerequisites:
 #   1. 安装 DevEco Studio 5.0+ (NEXT)
@@ -35,8 +35,8 @@ BUILD_MODE="${1:-debug}"
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
 
 echo "============================================"
-echo " Patent Hub - HarmonyOS HAP 构建"
-echo " Patent Hub - HarmonyOS HAP Build"
+echo " InnoForge - HarmonyOS HAP 构建"
+echo " InnoForge - HarmonyOS HAP Build"
 echo " 构建模式 / Build mode: ${BUILD_MODE}"
 echo "============================================"
 
